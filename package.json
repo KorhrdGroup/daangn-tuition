@@ -1,0 +1,22 @@
+{
+  "name": "daangn-tuition",
+  "private": true,
+  "description": "한평생원격교육원 사회복지사 2급 — 수강료 공개 랜딩 (최종학력 선택 → 기간·비용 공개 → 상담 신청, 오피스 문의DB 당근_수강료오픈)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
